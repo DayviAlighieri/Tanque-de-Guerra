@@ -1,0 +1,35 @@
+.card {
+    display: flex;
+    flex-direction:column;
+    width: 7rem;
+    background-color: rgb(251, 251, 251);
+    padding: 2rem;
+    align-items: center;
+    border-radius: 2px;
+    box-shadow: 2px 5px 5px;
+    margin-bottom: 1rem;
+}
+.card:hover {
+    transform: scale(1.1);
+    
+}
+
+.card img {
+    width: 112%;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card h4 {
+    color: rgb(11, 11, 11);
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    color: rgb(221, 9, 9);
+}
+
+.card p {
+    text-align:left;
+    margin-bottom: 10px;
+}

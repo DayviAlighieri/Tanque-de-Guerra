@@ -1,0 +1,45 @@
+button {
+  background-color: rgb(75, 83, 32);
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+  font-family: monospace;
+  color: rgb(255, 255, 255);
+}
+
+button:hover {
+  background-color: #7f554b;
+}
+
+input {
+  background-color: rgb(255, 255, 255);
+  border-color: rgb(75, 83, 32);
+  border-radius: 5px;
+  padding: 10px;
+  margin: 5px;
+
+}
+.nav {
+  display: flex;
+  padding: 20px;
+  margin: 10px;
+  justify-content: center;
+  width: 96%;
+  height: 15px;
+  align-items: center;
+}
+
+.profile {
+  display:flex;
+  font-size: 40px;
+  margin: 10px;
+  padding: 5px;
+  color:rgb(75, 83, 32);
+}
+.profile:hover {
+  display:flex;
+  font-size: 40px;
+  margin: 10px;
+
+  color:#7f554b;;
+}
